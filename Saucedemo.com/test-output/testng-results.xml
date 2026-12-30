@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[DataBase Connected]]>
+    </line>
+    <line>
+      <![CDATA[Logout]]>
+    </line>
+    <line>
+      <![CDATA[Logout]]>
+    </line>
+    <line>
+      <![CDATA[Logout]]>
+    </line>
+    <line>
+      <![CDATA[Logout]]>
+    </line>
+    <line>
+      <![CDATA[CLosed the database]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-28T09:01:14 IST" name="Suite" finished-at="2026-12-28T09:03:24 IST" duration-ms="129728">
+    <groups>
+      <group name="smoke">
+        <method signature="Checkout.chkout()[pri:0, instance:SauceDemo.Checkout@12468a38]" name="chkout" class="SauceDemo.Checkout"/>
+        <method signature="RemoveCart.romove()[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" name="romove" class="SauceDemo.RemoveCart"/>
+        <method signature="SortProducts.sortproducts()[pri:0, instance:SauceDemo.SortProducts@6572421]" name="sortproducts" class="SauceDemo.SortProducts"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-28T09:01:14 IST" name="Test" finished-at="2026-12-28T09:03:24 IST" duration-ms="129728">
+      <class name="SauceDemo.RemoveCart">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" started-at="2026-12-28T09:02:33 IST" name="configBC" finished-at="2026-12-28T09:02:40 IST" duration-ms="6896" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" started-at="2026-12-28T09:02:40 IST" name="configBM" finished-at="2026-12-28T09:02:48 IST" duration-ms="8157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="romove()[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" started-at="2026-12-28T09:02:48 IST" name="romove" finished-at="2026-12-28T09:03:21 IST" duration-ms="33055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- romove -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" started-at="2026-12-28T09:03:21 IST" name="configAM" finished-at="2026-12-28T09:03:21 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:SauceDemo.RemoveCart@6b81ce95]" started-at="2026-12-28T09:03:21 IST" name="configAC" finished-at="2026-12-28T09:03:24 IST" duration-ms="2534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- SauceDemo.RemoveCart -->
+      <class name="SauceDemo.SortProducts">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:SauceDemo.SortProducts@6572421]" started-at="2026-12-28T09:02:13 IST" name="configBC" finished-at="2026-12-28T09:02:20 IST" duration-ms="7391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:SauceDemo.SortProducts@6572421]" started-at="2026-12-28T09:02:20 IST" name="configBM" finished-at="2026-12-28T09:02:28 IST" duration-ms="7141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="sortproducts()[pri:0, instance:SauceDemo.SortProducts@6572421]" started-at="2026-12-28T09:02:28 IST" name="sortproducts" finished-at="2026-12-28T09:02:30 IST" duration-ms="2783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortproducts -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:SauceDemo.SortProducts@6572421]" started-at="2026-12-28T09:02:30 IST" name="configAM" finished-at="2026-12-28T09:02:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:SauceDemo.SortProducts@6572421]" started-at="2026-12-28T09:02:30 IST" name="configAC" finished-at="2026-12-28T09:02:33 IST" duration-ms="2638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- SauceDemo.SortProducts -->
+      <class name="SauceDemo.Checkout">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:14 IST" name="configBS" finished-at="2026-12-28T09:01:14 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[DataBase Connected]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:14 IST" name="configBC" finished-at="2026-12-28T09:01:27 IST" duration-ms="13377" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:28 IST" name="configBM" finished-at="2026-12-28T09:01:34 IST" duration-ms="5931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="chkout()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:34 IST" name="chkout" finished-at="2026-12-28T09:01:48 IST" duration-ms="13938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chkout -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:48 IST" name="configAM" finished-at="2026-12-28T09:01:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:01:48 IST" name="configAC" finished-at="2026-12-28T09:01:49 IST" duration-ms="1626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:SauceDemo.Checkout@12468a38]" started-at="2026-12-28T09:03:24 IST" name="configAS" finished-at="2026-12-28T09:03:24 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[CLosed the database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- SauceDemo.Checkout -->
+      <class name="SauceDemo.AddTocart">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:SauceDemo.AddTocart@5b239d7d]" started-at="2026-12-28T09:01:49 IST" name="configBC" finished-at="2026-12-28T09:01:58 IST" duration-ms="8826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:SauceDemo.AddTocart@5b239d7d]" started-at="2026-12-28T09:01:58 IST" name="configBM" finished-at="2026-12-28T09:02:07 IST" duration-ms="8600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addtocart()[pri:0, instance:SauceDemo.AddTocart@5b239d7d]" started-at="2026-12-28T09:02:07 IST" name="addtocart" finished-at="2026-12-28T09:02:12 IST" duration-ms="5309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addtocart -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:SauceDemo.AddTocart@5b239d7d]" started-at="2026-12-28T09:02:12 IST" name="configAM" finished-at="2026-12-28T09:02:12 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:SauceDemo.AddTocart@5b239d7d]" started-at="2026-12-28T09:02:12 IST" name="configAC" finished-at="2026-12-28T09:02:13 IST" duration-ms="734" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [99da8bed3853ab1e2f2ae7343dfc3066, close {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51822}, goog:processID: 14948, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51822/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 99da8bed3853ab1e2f2ae7343dfc3066]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [99da8bed3853ab1e2f2ae7343dfc3066, close {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51822}, goog:processID: 14948, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51822/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 99da8bed3853ab1e2f2ae7343dfc3066
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:825)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:829)
+at org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:603)
+at Utility.WebdriverUtilities.quitTheBrowser(WebdriverUtilities.java:80)
+at SauceDemo.BaseClass.configAC(BaseClass.java:91)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:238)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:223)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:137)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- SauceDemo.AddTocart -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
