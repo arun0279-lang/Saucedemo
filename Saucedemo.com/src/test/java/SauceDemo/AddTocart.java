@@ -32,5 +32,6 @@ public class AddTocart extends BaseClass{
 		String ActualProduct = items.getsaucelabBag().getText();
 		System.out.println("Actual product in cart"+ActualProduct);
 		driver.close();
+		//The code is changed.
 	}
 }
